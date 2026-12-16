@@ -10,7 +10,7 @@ default:
 image: node:26-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818
 
 include:
-  - component: gitlab.com/thelabnyc/thelab-ci-components/review@0.11.0
+  - component: gitlab.com/thelabnyc/thelab-ci-components/review@0.12.0
 
 test:
   script:
