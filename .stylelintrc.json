@@ -1,3 +1,3 @@
 {
-    "extends": "@thelabnyc/standards/stylelint.config"
+    "extends": "@thelabnyc/standards/stylelint.config.js"
 }
